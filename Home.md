@@ -1,6 +1,6 @@
 Welcome to the AWS-ECS-Tutorial wiki!
 
-###ECS 
+### ECS 
 -- Learnt Creation of Task Definition - Contains docker containers
 -- Creation of Cluster - logical grouping of EC2 instances on which tasks can be placed
 -- Service - allows to run and maintain number of instances of a task definition simultaneously
